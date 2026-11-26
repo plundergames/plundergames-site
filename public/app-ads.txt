@@ -1,7 +1,8 @@
-# app-ads.txt for plundergames.de (Plunder Games) - LevelPlay: ironSource Ads + Unity Ads
+# app-ads.txt for plundergames.de (Plunder Games) - LevelPlay: ironSource Ads + Unity Ads; AdMob for Habit Tower
 OWNERDOMAIN=plundergames.de
 
 # Direct
+google.com, pub-6967796263931195, DIRECT, f08c47fec0942fa0 # AdMob (Habit Tower)
 unity.com, 1241434, DIRECT, 96cabb5fbdde37a7
 ironsrc.com, 177043, DIRECT
 

@@ -32,4 +32,12 @@ export const GAMES: Game[] = [
     badge: "Still at sea",
     tone: "cool",
   },
+  {
+    slug: "habit-tower",
+    name: "Habit Tower",
+    blurb:
+      "Habit tracker with a tower to build. Check off your habits, keep your streaks alive, and every check sends your workers to make the stones for the next floor.",
+    badge: "Almost in port",
+    tone: "warm",
+  },
 ];

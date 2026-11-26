@@ -5,11 +5,11 @@ Studio site for Plunder Games (`plundergames.de`): Next.js 16, static export, de
 - `npm install` · `npm run dev` (local) · `npm run check` (types) · `npm run build` (writes `./out`)
 - **Add a game:** one entry in `lib/site.ts` (`GAMES`) gives it `/<slug>/` plus sitemap + footer links. Privacy pages: see "Legal texts".
 - `public/CNAME` (custom domain) and `public/.nojekyll` must stay; `public/app-ads.txt` goes in the root of the site.
-- `public/app-ads.txt` is a copy of `Docs/Legal/app-ads.txt` in the game repo (source of truth there).
+- `public/app-ads.txt` is a copy of `Docs/Legal/app-ads.txt` in the Lootbeard game repo (source of truth there), plus the AdMob line for Habit Tower (`google.com, pub-6967796263931195, …`), which must survive every copy.
 - DNS (netcup): `plundergames.de` A records → 185.199.108.153 / .109.153 / .110.153 / .111.153, `www` CNAME → `plundergames.github.io`; then "Enforce HTTPS" in Settings → Pages.
 
 ## Legal texts
-- `content/<slug>/{privacy,terms}.md` are copies of the game repo's `Docs/Legal/{privacy-policy,terms}.en.md` (source of truth there) with `{{DATE}}` filled in. **Legal pages are English only** (owner decision); a game gets `/<slug>/privacy/` and `/<slug>/terms/` only for the files that exist. Rendered at build time with `marked`.
+- `content/<slug>/{privacy,terms}.md` are copies of the game repo's `Docs/Legal/{privacy-policy,terms}.en.md` (source of truth there; for Habit Tower `docs/legal/privacy-policy.en.md` in habit-streak-app) with `{{DATE}}` filled in. **Legal pages are English only** (owner decision); a game gets `/<slug>/privacy/` and `/<slug>/terms/` only for the files that exist. Rendered at build time with `marked`.
 - `/imprint/` renders `content/imprint.md` (copy of `Docs/Legal/imprint.en.md`; linked from every footer).
 - `content/privacy.md` = the site's own privacy policy (GitHub Pages logs, netcup DNS/mail, email contact) at `/privacy/`; update it when the site adds anything (fonts, scripts, forms, analytics).
 
