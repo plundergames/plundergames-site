@@ -25,7 +25,7 @@ The style image only sets the look; what is painted comes from the prompt.
 
 | File | Subject (prompt core) |
 |---|---|
-| `hero/*.webp` | layered, animated hero (below) |
+| `hero/scene.webp` | hero painting (below) |
 | `band.webp` | 4:1 harbor skyline from the water, mostly dark, for the inner-page header |
 | `card-lootbeard.webp` | 4:5 red-bearded pirate captain on the bow with a heap of loot; bottom third dark sea for text |
 | `card-grim-swordsman.webp` | 4:5 weary swordsman from behind facing a gothic castle, nervous skeleton with lantern behind a gravestone; bottom third dark |
@@ -34,22 +34,9 @@ The style image only sets the look; what is painted comes from the prompt.
 | `btn-amber.webp` / `btn-blue.webp` | blank 4:1 pill buttons: amber-brass (primary) and cobalt enamel with brass rim (nav) |
 | `ribbon-warm.webp` / `ribbon-cool.webp` | blank swallowtail ribbons for card badges |
 
-## Hero layers (`public/art/hero/`, `components/HeroScene.tsx`)
+## Hero (`public/art/hero/scene.webp`, `components/HeroScene.tsx`)
 
-The hero is one painting split into layers so parts can move. First a complete 16:9 scene was generated (pirate harbor at night: left 45 % calm sky/sea for the headline; right: moon, lighthouse on a cliff, crooked town and pier, anchored pirate ship, pirate with a teal lantern on a jetty with a treasure chest). Each layer was then generated **with that scene attached as the first reference image** (style image second), asking to keep only one part, so the layers line up:
-
-| Layer | Prompt core | Motion (globals.css) |
-|---|---|---|
-| `sky.webp` | background plate: only sky and sea, everything else removed, soft glow where the moon was; opaque | – (stars on top twinkle) |
-| `moon.webp` | the moon disc alone, no halo | glow pulses behind it |
-| `clouds.webp` | wide strip of separate cloud banks, empty left/right edges so it tiles | drifts left |
-| `ship.webp` | the ship alone, hull painted below the waterline | bobs and rocks |
-| `waves.webp` | wide strip of wave crests/glints, empty edges | two copies scroll at different speeds, blended with `screen` |
-| `land.webp` | cliff, lighthouse, town, pier in the same framing, hidden parts painted in | lamp flickers, CSS beam sweeps |
-| `fore.webp` | jetty, bollard, rope, chest in the same framing, pirate removed | – |
-| `pirate-first.avif` (+ `.webp` fallback) | the pirate: frame 1 of the first layered hero sprite (463 × 677 upscaled 1.5×), white matte removed; slight CSS breathing. Earlier 4-pose/32-frame sprites are in git history |
-
-Post-processing (sharp): sprite alpha below ~140 is cut and the rest stretched (the tool leaves a pale matte fringe); clouds/waves get a milder alpha curve. The raw 4-pose sheet drifted by up to 20 px between poses and looked choppy with hard steps; aligned on the boot and interpolated it runs smoothly. (An owner-made 16-frame GIF version was live in between; the interpolated generated poses were preferred.) Positions in CSS are percentages measured on the original scene (moon centre 76.8 % / 10.3 %, lamp 91.9 % / 9.4 %, …). The stage keeps 16:9 and covers the section like `background-size: cover`, anchored at 72 % horizontally; vertically it crops 15 % from the top and 85 % from the bottom so moon and lighthouse stay visible on wide screens (the hero is at least half the viewport width tall). Everything stops under `prefers-reduced-motion`.
+One still 16:9 painting (pirate harbor at night: left 45 % calm sky/sea for the headline; right: moon, lighthouse on a cliff, crooked town and pier, anchored pirate ship, pirate with a teal lantern on a jetty with a treasure chest), exported from `art-source/hero-first-original.png`. The stage keeps 16:9 and covers the section like `background-size: cover`, anchored at 72 % horizontally; vertically it crops 15 % from the top and 85 % from the bottom so moon and lighthouse stay visible on wide screens (the hero is at least half the viewport width tall). An earlier layered, animated version (sky, moon, clouds, ship, waves, land, foreground, pirate sprite) was dropped on 26 Nov 2026 to keep it simple; it is in git history.
 
 ## Share image
 
@@ -57,4 +44,4 @@ Post-processing (sharp): sprite alpha below ~140 is cut and the rest stretched (
 
 ## Archive
 
-`art-source/hero-first-original.png` is the very first complete hero painting (full-resolution original of the 15 Nov 2026 generation, pirate harbor at night with the lantern pirate, ship, lighthouse and treasure chest). It is not part of the site build (outside `public/`). Everything in `public/art/hero/` was cut from or built on it.
+`art-source/hero-first-original.png` is the very first complete hero painting (full-resolution original of the 15 Nov 2026 generation, pirate harbor at night with the lantern pirate, ship, lighthouse and treasure chest). It is not part of the site build (outside `public/`). `public/art/hero/scene.webp` is exported from it.
