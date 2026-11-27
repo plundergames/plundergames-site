@@ -18,6 +18,7 @@ export default function Legal() {
             {hasDoc(g.slug, "privacy") ? <Link href={`/${g.slug}/privacy/`}>Privacy policy</Link> : "Privacy policy (coming)"}
             {" · "}
             {hasDoc(g.slug, "terms") ? <Link href={`/${g.slug}/terms/`}>Terms of Service</Link> : "Terms (coming)"}
+            {hasDoc(g.slug, "delete-account") && <>{" · "}<Link href={`/${g.slug}/delete-account/`}>Delete your account</Link></>}
           </li>
         ))}
         <li><Link href="/privacy/">Privacy policy for this website</Link></li>

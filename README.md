@@ -9,7 +9,7 @@ Studio site for Plunder Games (`plundergames.de`): Next.js 16, static export, de
 - DNS (netcup): `plundergames.de` A records → 185.199.108.153 / .109.153 / .110.153 / .111.153, `www` CNAME → `plundergames.github.io`; then "Enforce HTTPS" in Settings → Pages.
 
 ## Legal texts
-- `content/<slug>/{privacy,terms}.md` are copies of the game repo's `Docs/Legal/{privacy-policy,terms}.en.md` (source of truth there; for Habit Tower `docs/legal/privacy-policy.en.md` in habit-streak-app) with `{{DATE}}` filled in. **Legal pages are English only** (owner decision); a game gets `/<slug>/privacy/` and `/<slug>/terms/` only for the files that exist. Rendered at build time with `marked`.
+- `content/<slug>/{privacy,terms}.md` are copies of the game repo's `Docs/Legal/{privacy-policy,terms}.en.md` (source of truth there; for Habit Tower `docs/legal/privacy-policy.en.md` in habit-streak-app) with `{{DATE}}` filled in. **Legal pages are English only** (owner decision); a game gets `/<slug>/privacy/`, `/<slug>/terms/` and `/<slug>/delete-account/` (the account-deletion page Google Play links to; Habit Tower: `docs/legal/delete-account.en.md`) only for the files that exist. Rendered at build time with `marked`.
 - `/imprint/` renders `content/imprint.md` (copy of `Docs/Legal/imprint.en.md`; linked from every footer).
 - `content/privacy.md` = the site's own privacy policy (GitHub Pages logs, netcup DNS/mail, email contact) at `/privacy/`; update it when the site adds anything (fonts, scripts, forms, analytics).
 
