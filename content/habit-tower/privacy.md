@@ -1,6 +1,6 @@
 # Privacy Policy for Habit Tower
 
-Last updated: 26 November 2026
+Last updated: 23 December 2026
 
 This policy explains what data the mobile app **Habit Tower** (Android, later iOS) processes, why, and what your rights are. Habit Tower is a habit tracker with a small tower-building game. Unlike our other games, it keeps your habits and progress in an online database (**Google Firebase**, database in Frankfurt, Germany), so you can use the app offline, keep your progress when you change phones, and appear on the leaderboard. Data only goes to the providers named below.
 
@@ -48,7 +48,7 @@ We store the purchase tokens of your purchases with your account (see section 3)
 
 ## 6. Ads
 
-Habit Tower shows ads through **Google AdMob**: a **reward video** in the shop that you start yourself (a few diamonds, once a day), and occasionally a full-screen ad after you build a tower floor (at most every second floor, twice a day, not in your first week). With **Pro** no ads are shown.
+Habit Tower shows ads through **Google AdMob**: a **reward video** in the shop that you start yourself (a few diamonds, once a day), and occasionally a full-screen ad after you build a tower floor (at most every second floor, twice a day, not in your first week). With **Pro**, only the voluntary reward video remains.
 
 **What is processed:** your device's advertising ID, IP address and the approximate location derived from it, device and app details, and how you interact with the ad (viewed, closed, clicked).
 
