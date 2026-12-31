@@ -12,8 +12,8 @@ export default function DailyHealthTable() {
         <p>A private script for my own use only. It is not offered to anyone else.</p>
         <h2>Privacy</h2>
         <p>
-          It reads my own daily health data and stores it in my own files, including my personal cloud storage. Nothing
-          is sold or shared with anyone else. I can delete the files and withdraw the script&apos;s access at any time.
+          It reads my own daily health data and stores it in my own files. Nothing is sold or shared with
+          anyone else. I can delete the files and withdraw the script&apos;s access at any time.
         </p>
         <h2>Terms</h2>
         <p>
